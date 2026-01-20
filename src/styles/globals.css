@@ -188,7 +188,15 @@
   .glow-cyan {
     box-shadow: var(--shadow-neon-cyan);
   }
-  
+
+  .glow-yellow {
+    box-shadow: var(--shadow-neon-yellow);
+  }
+
+  .glow-red {
+    box-shadow: var(--shadow-neon-red);
+  }
+
   /* Button Variants */
   .btn {
     @apply px-6 py-3 rounded-lg font-semibold transition-all duration-300;

@@ -4,17 +4,15 @@ import { ThemeProvider } from '@context/ThemeContext'
 import { useAuth } from '@hooks/useAuth'
 import { ROUTES } from '@constants/routes'
 
-// Import the actual Home page component
+// Import public pages
 import Home from '@pages/public/Home'
+import Login from '@pages/public/Login'
 
 // Home page component
 const HomePage = () => <Home />
 
-const LoginPage = () => (
-  <div className="min-h-screen flex items-center justify-center">
-    <h1 className="text-4xl font-bold text-gradient">Login Page - Coming in Phase 2</h1>
-  </div>
-)
+// Login page component
+const LoginPage = () => <Login />
 
 const DashboardPage = () => (
   <div className="min-h-screen flex items-center justify-center">
