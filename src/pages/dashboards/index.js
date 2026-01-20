@@ -1,75 +1,35 @@
-/**
- * Dashboards Module - Placeholder Structure
- *
- * This module will contain all role-based dashboards:
- * - SuperAdminDashboard
- * - AdminDashboard
- * - TeacherDashboard
- * - StudentDashboard
- * - ParentDashboard
- * - AccountantDashboard
- * - ReceptionistDashboard
- *
- * Each dashboard will be organized as:
- * dashboards/[RoleName]/
- *   ├── Overview.jsx
- *   ├── [Feature].jsx
- *   └── index.jsx
- */
+// Super Admin Dashboard
+export { default as SuperAdminOverview } from './SuperAdminDashboard/Overview'
+export { default as SuperAdminSystemHealth } from './SuperAdminDashboard/SystemHealth'
 
-import { ROLES } from '@constants/roles'
+// Admin Dashboard
+export { default as AdminAcademicOverview } from './AdminDashboard/AcademicOverview'
+export { default as AdminStudentStats } from './AdminDashboard/StudentStats'
+export { default as AdminRecentActivity } from './AdminDashboard/RecentActivity'
 
-// Placeholder exports - to be implemented in Phase 2+
-export const SuperAdminDashboard = () => null
-export const AdminDashboard = () => null
-export const TeacherDashboard = () => null
-export const StudentDashboard = () => null
-export const ParentDashboard = () => null
-export const AccountantDashboard = () => null
-export const ReceptionistDashboard = () => null
+// Teacher Dashboard
+export { default as TeacherClassOverview } from './TeacherDashboard/ClassOverview'
+export { default as TeacherAttendanceView } from './TeacherDashboard/AttendanceView'
+export { default as TeacherHomeworkView } from './TeacherDashboard/HomeworkView'
 
-// Dashboard metadata
-export const DASHBOARD_CONFIG = {
-  [ROLES.SUPER_ADMIN]: {
-    path: '/dashboard/super-admin',
-    label: 'Super Admin Dashboard',
-    icon: 'UserCog',
-    color: 'purple',
-  },
-  [ROLES.ADMIN]: {
-    path: '/dashboard/admin',
-    label: 'Admin Dashboard',
-    icon: 'Briefcase',
-    color: 'blue',
-  },
-  [ROLES.TEACHER]: {
-    path: '/dashboard/teacher',
-    label: 'Teacher Dashboard',
-    icon: 'GraduationCap',
-    color: 'cyan',
-  },
-  [ROLES.STUDENT]: {
-    path: '/dashboard/student',
-    label: 'Student Portal',
-    icon: 'Users',
-    color: 'green',
-  },
-  [ROLES.PARENT]: {
-    path: '/dashboard/parent',
-    label: 'Parent Portal',
-    icon: 'User',
-    color: 'yellow',
-  },
-  [ROLES.ACCOUNTANT]: {
-    path: '/dashboard/accountant',
-    label: 'Finance Dashboard',
-    icon: 'CreditCard',
-    color: 'orange',
-  },
-  [ROLES.RECEPTIONIST]: {
-    path: '/dashboard/receptionist',
-    label: 'Front Desk Dashboard',
-    icon: 'Headphones',
-    color: 'pink',
-  },
-}
+// Student Dashboard
+export { default as StudentTimetableView } from './StudentDashboard/TimetableView'
+export { default as StudentHomeworkList } from './StudentDashboard/HomeworkList'
+export { default as StudentExamsResults } from './StudentDashboard/ExamsResults'
+export { default as StudentStudyMaterials } from './StudentDashboard/StudyMaterials'
+
+// Parent Dashboard
+export { default as ParentChildOverview } from './ParentDashboard/ChildOverview'
+export { default as ParentAttendanceTracking } from './ParentDashboard/AttendanceTracking'
+export { default as ParentFeesStatus } from './ParentDashboard/FeesStatus'
+
+// Accountant Dashboard
+export { default as AccountantFeeCollection } from './AccountantDashboard/FeeCollection'
+export { default as AccountantExpenseTracker } from './AccountantDashboard/ExpenseTracker'
+export { default as AccountantInvoiceGenerator } from './AccountantDashboard/InvoiceGenerator'
+export { default as AccountantSalaryDisbursement } from './AccountantDashboard/SalaryDisbursement'
+
+// Receptionist Dashboard
+export { default as ReceptionistInquiryForms } from './ReceptionistDashboard/InquiryForms'
+export { default as ReceptionistVisitorLog } from './ReceptionistDashboard/VisitorLog'
+export { default as ReceptionistAdmissionRequests } from './ReceptionistDashboard/AdmissionRequests'
