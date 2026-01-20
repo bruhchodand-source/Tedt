@@ -1,5 +1,5 @@
-import React, { useState } from 'react'
-import { Building, Users, GraduationCap, BarChart3, AlertTriangle, TrendingUp, Activity, Server } from 'lucide-react'
+import { useState } from 'react'
+import { Building, Users, GraduationCap, BarChart3, TrendingUp, Activity, Server } from 'lucide-react'
 import { Card, CardHeader, CardTitle, CardContent } from '@components/common/Card'
 import { Button } from '@components/common/Button'
 import { Badge } from '@components/common/Badge'

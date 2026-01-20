@@ -28,6 +28,7 @@ import {
   TeacherClassOverview,
   TeacherAttendanceView,
   TeacherHomeworkView,
+  TeacherExamsView,
   
   // Student Dashboard
   StudentTimetableView,
@@ -39,6 +40,7 @@ import {
   ParentChildOverview,
   ParentAttendanceTracking,
   ParentFeesStatus,
+  ParentNotificationsPanel,
   
   // Accountant Dashboard
   AccountantFeeCollection,
@@ -160,6 +162,12 @@ const TeacherHomeworkViewPage = () => (
   </DashboardLayout>
 )
 
+const TeacherExamsViewPage = () => (
+  <DashboardLayout>
+    <TeacherExamsView />
+  </DashboardLayout>
+)
+
 // Student Dashboard Routes
 const StudentTimetableViewPage = () => (
   <DashboardLayout>
@@ -201,6 +209,12 @@ const ParentAttendanceTrackingPage = () => (
 const ParentFeesStatusPage = () => (
   <DashboardLayout>
     <ParentFeesStatus />
+  </DashboardLayout>
+)
+
+const ParentNotificationsPanelPage = () => (
+  <DashboardLayout>
+    <ParentNotificationsPanel />
   </DashboardLayout>
 )
 
@@ -404,6 +418,14 @@ const AppRoutes = () => {
           </ProtectedRoute>
         }
       />
+      <Route
+        path="/dashboard/exams"
+        element={
+          <ProtectedRoute>
+            <TeacherExamsViewPage />
+          </ProtectedRoute>
+        }
+      />
 
       {/* Student Routes */}
       <Route
@@ -461,6 +483,14 @@ const AppRoutes = () => {
         element={
           <ProtectedRoute>
             <ParentFeesStatusPage />
+          </ProtectedRoute>
+        }
+      />
+      <Route
+        path="/dashboard/notifications"
+        element={
+          <ProtectedRoute>
+            <ParentNotificationsPanelPage />
           </ProtectedRoute>
         }
       />

@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { Server, Database, Wifi, HardDrive, Cpu, MemoryStick, Activity, AlertTriangle, CheckCircle, Clock } from 'lucide-react'
 import { Card, CardHeader, CardTitle, CardContent } from '@components/common/Card'
 import { Button } from '@components/common/Button'

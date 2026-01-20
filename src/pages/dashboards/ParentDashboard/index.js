@@ -1,3 +1,4 @@
-import { default as ChildOverview } from './ChildOverview'
-import { default as AttendanceTracking } from './AttendanceTracking'
-import { default as FeesStatus } from './FeesStatus'
+export { default as ChildOverview } from './ChildOverview'
+export { default as AttendanceTracking } from './AttendanceTracking'
+export { default as FeesStatus } from './FeesStatus'
+export { default as NotificationsPanel } from './NotificationsPanel'
