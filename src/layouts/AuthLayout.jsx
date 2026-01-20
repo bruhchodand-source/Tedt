@@ -1,5 +1,3 @@
-import React from 'react'
-
 const AuthLayout = ({ children }) => {
   return (
     <div className="min-h-screen bg-dark-900 flex items-center justify-center p-4 relative overflow-hidden">

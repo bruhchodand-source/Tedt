@@ -1,4 +1,4 @@
-import React, { useState } from 'react'
+import { useState } from 'react'
 import { FileText, DollarSign, Calendar, Download, Send, Edit, Plus } from 'lucide-react'
 import { Card, CardHeader, CardTitle, CardContent } from '@components/common/Card'
 import { Button } from '@components/common/Button'

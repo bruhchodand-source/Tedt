@@ -1,5 +1,5 @@
-import React, { useState } from 'react'
-import { UserCheck, Calendar, Users, Clock, CheckCircle, XCircle, AlertTriangle, Filter, Download } from 'lucide-react'
+import { useState } from 'react'
+import { UserCheck, Calendar, Users, Clock, CheckCircle, XCircle, AlertTriangle, Download } from 'lucide-react'
 import { Card, CardHeader, CardTitle, CardContent } from '@components/common/Card'
 import { Button } from '@components/common/Button'
 import { Badge } from '@components/common/Badge'

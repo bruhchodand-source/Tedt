@@ -11,6 +11,7 @@ export { default as AdminRecentActivity } from './AdminDashboard/RecentActivity'
 export { default as TeacherClassOverview } from './TeacherDashboard/ClassOverview'
 export { default as TeacherAttendanceView } from './TeacherDashboard/AttendanceView'
 export { default as TeacherHomeworkView } from './TeacherDashboard/HomeworkView'
+export { default as TeacherExamsView } from './TeacherDashboard/ExamsView'
 
 // Student Dashboard
 export { default as StudentTimetableView } from './StudentDashboard/TimetableView'
@@ -22,6 +23,7 @@ export { default as StudentStudyMaterials } from './StudentDashboard/StudyMateri
 export { default as ParentChildOverview } from './ParentDashboard/ChildOverview'
 export { default as ParentAttendanceTracking } from './ParentDashboard/AttendanceTracking'
 export { default as ParentFeesStatus } from './ParentDashboard/FeesStatus'
+export { default as ParentNotificationsPanel } from './ParentDashboard/NotificationsPanel'
 
 // Accountant Dashboard
 export { default as AccountantFeeCollection } from './AccountantDashboard/FeeCollection'

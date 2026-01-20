@@ -36,6 +36,7 @@ import {
   Headphones,
   ArrowRight,
   AlertCircle,
+  Shield,
   Loader2,
 } from 'lucide-react'
 
