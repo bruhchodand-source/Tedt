@@ -82,7 +82,9 @@
   --shadow-neon-purple: 0 0 20px rgba(144, 40, 255, 0.5);
   --shadow-neon-green: 0 0 20px rgba(0, 230, 138, 0.5);
   --shadow-neon-cyan: 0 0 20px rgba(0, 188, 212, 0.5);
-  
+  --shadow-neon-yellow: 0 0 20px rgba(245, 158, 11, 0.5);
+  --shadow-neon-red: 0 0 20px rgba(239, 68, 68, 0.5);
+
   /* 3D Floating Shadows */
   --shadow-floating: 0 10px 40px rgba(0, 0, 0, 0.3);
   --shadow-floating-lg: 0 20px 60px rgba(0, 0, 0, 0.4);
