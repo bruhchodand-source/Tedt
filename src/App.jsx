@@ -4,12 +4,11 @@ import { ThemeProvider } from '@context/ThemeContext'
 import { useAuth } from '@hooks/useAuth'
 import { ROUTES } from '@constants/routes'
 
-// Placeholder components (to be created in Phase 2)
-const HomePage = () => (
-  <div className="min-h-screen flex items-center justify-center">
-    <h1 className="text-4xl font-bold text-gradient">Home Page - Coming in Phase 2</h1>
-  </div>
-)
+// Import the actual Home page component
+import Home from '@pages/public/Home'
+
+// Home page component
+const HomePage = () => <Home />
 
 const LoginPage = () => (
   <div className="min-h-screen flex items-center justify-center">
